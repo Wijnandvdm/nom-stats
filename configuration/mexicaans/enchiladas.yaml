@@ -1,23 +1,44 @@
 recipe_name: 'Nacho Average Enchilada Piñatas'
 description: 'The ultimate oven love story: cheese meets spice, happily ever after'
-ingredients:
-  - name: 'gehakt'
-    quantity: 250
-  - name: 'ah tortilla medium'
-    quantity: 120
-  - name: 'ah terra bonenmix'
-    quantity: 65
-  - name: 'passata'
-    quantity: 135
-  - name: 'ah geraspte kaas 20+'
-    quantity: 75
-  - name: 'ui'
-    quantity: 1
-  - name: 'jalapeno'
-    quantity: 0.5
-  - name: 'enchilada kruidenmix'
-    quantity: 12
-    recipe_reference: 'enchilada_kruidenmix'
+variants:
+  chonky:
+    ingredients:
+      - name: 'gehakt'
+        quantity: 250
+      - name: 'santa maria extra thin tortilla wheat medium'
+        quantity: 92
+      - name: 'ah terra bonenmix'
+        quantity: 65
+      - name: 'passata'
+        quantity: 135
+      - name: 'ah geraspte kaas 20+'
+        quantity: 75
+      - name: 'ui'
+        quantity: 1
+      - name: 'jalapeno'
+        quantity: 0.5
+      - name: 'enchilada kruidenmix'
+        quantity: 12
+        recipe_reference: 'enchilada_kruidenmix'
+  less chonky:
+    ingredients:
+      - name: 'gehakt'
+        quantity: 125
+      - name: 'santa maria extra thin tortilla wheat medium'
+        quantity: 92
+      - name: 'ah terra bonenmix'
+        quantity: 65
+      - name: 'passata'
+        quantity: 135
+      - name: 'ah geraspte kaas 20+'
+        quantity: 75
+      - name: 'ui'
+        quantity: 1
+      - name: 'jalapeno'
+        quantity: 0.5
+      - name: 'enchilada kruidenmix'
+        quantity: 12
+        recipe_reference: 'enchilada_kruidenmix'
 steps:
   - "Snij de ui"
   - "Bak gehakt met de kruidenmix"
