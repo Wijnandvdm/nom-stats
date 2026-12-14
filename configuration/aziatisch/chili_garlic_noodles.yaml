@@ -1,8 +1,8 @@
 recipe_name: 'Chili Garlic Noodles'
 description: "Who needs peanut butter and jelly when you got chili oil and garlic?"
 ingredients:
-  - name: 'kipdijfilet'
-    quantity: 300
+  - name: 'gehakt'
+    quantity: 250
   - name: 'go-tan sojasaus'
     quantity: 40
   - name: 'knoflook'
